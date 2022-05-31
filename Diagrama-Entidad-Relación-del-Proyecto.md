@@ -1,3 +1,4 @@
-# Bienvenido a Mi Portfolio de Argentina Programa 
-[Untitled Diagram.drawio (1).pdf](https://github.com/ViktorMendocino/Mi-Portfolio---Argentina-Programa/files/8801048/Untitled.Diagram.drawio.1.pdf)
+# Diagrama Entidad Relación de mi Proyecto
+
+![Untitled Diagram](https://user-images.githubusercontent.com/86539888/171070005-e649c8d0-859c-4627-a629-2c3bcf3460eb.jpg)
 
